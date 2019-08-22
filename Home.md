@@ -1,10 +1,10 @@
 # Freep
 ## Ontologías
--[perfil](perfil) 
--pedido
--puntos
--pago
--entrega
+* -[perfil](perfil) 
+* -pedido
+* -puntos
+* -pago
+* -entrega
 
 ## Secciones
 -inicio
