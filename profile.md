@@ -1,4 +1,4 @@
 * nombre: **name**: *String*
-* correo: **mail**: *tring*
-* pedidos: ****:
+* correo: **mail**: *String*
+* pedidos: **pedidos**:
 * puntos: ****:
